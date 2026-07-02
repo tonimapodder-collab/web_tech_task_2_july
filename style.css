@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+ 
+body{
+    font-family:Arial,sans-serif;
+    background:rgba(196, 138, 179, 0.473);
+}
+ 
+#header{
+    background:#940d72;
+    color:rgb(255, 255, 255);
+    text-align:center;
+    padding:20px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+ 
+nav ul{
+    list-style:none;
+}
+ 
+nav ul li{
+    display:inline-block;
+    margin:10px;
+}
+ 
+nav ul li a{
+    color:hsl(0, 69%, 97%);
+    text-decoration:none;
+}
+ 
+.welcome{
+    text-align:center;
+    padding:40px;
+}
+ 
+button{
+    background:rgb(121, 12, 103);
+    color:rgb(253, 240, 240);
+    padding:10px 20px;
+    border:none;
+    margin-top:15px;
+}
+ 
+.courses{
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+    padding:30px;
+}
+ 
+.course-card{
+    display:inline-block;
+    width:250px;
+    background:#f5f0f0;
+    border:1px solid gray;
+    margin:10px;
+    padding:20px;
+    position:relative;
+}
+ 
+.badge{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:red;
+    color:#f7eded;
+    padding:5px;
+}
+ 
+.notice{
+    padding:30px;
+    text-align:center;
+}
+ 
+.notice-box{
+    height:120px;
+    overflow:auto;
+    background:rgb(250, 247, 247);
+    border:2px solid gray;
+    padding:15px;
+    max-width:600px;
+    margin:auto;
+}
+ 
+.campus{
+    padding:40px;
+    text-align:center;
+}
+ 
+.image-box{
+    position:relative;
+    display:inline-block;
+}
+ 
+.image-box img{
+    width:700px;
+    max-width:100%;
+}
+ 
+.info-box{
+    position:absolute;
+    bottom:20px;
+    left:20px;
+    background:rgb(250, 247, 247);
+    padding:15px;
+    z-index:5;
+}
+ 
+.contact-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#c2168b;
+    color:white;
+    padding:15px;
+    text-decoration:none;
+}
+ 
+footer{
+    background:lab(39.67% 68.57 -28.35);
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+ 
